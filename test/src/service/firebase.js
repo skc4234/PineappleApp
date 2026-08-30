@@ -7,14 +7,14 @@ import { getDatabase } from "firebase/database";
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-    apiKey: "AIzaSyAKmtK0a2WCXtMRRILItUQui6nFuj7yPcE",
-    authDomain: "chatting-cf17a.firebaseapp.com",
-    databaseURL: "https://chatting-cf17a-default-rtdb.firebaseio.com",
-    projectId: "chatting-cf17a",
-    storageBucket: "chatting-cf17a.appspot.com",
-    messagingSenderId: "940241354973",
-    appId: "1:940241354973:web:e368e6920e77cbabed1b34",
-    measurementId: "G-0F46KSDMZZ"
+  apiKey: process.env.REACT_APP_FIREBASE_API_KEY,
+  authDomain: process.env.REACT_APP_FIREBASE_AUTH_DOMAIN,
+  databaseURL: process.env.REACT_APP_FIREBASE_DB_URL,
+  projectId: process.env.REACT_APP_FIREBASE_PROJECT_ID,
+  storageBucket: process.env.REACT_APP_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: process.env.REACT_APP_FIREBASE_MESSAGING_SENDER_ID,
+  appId: process.env.REACT_APP_FIREBASE_APP_ID,
+  measurementId: process.env.REACT_APP_FIREBASE_MEASUREMENT_ID
 };
 
 // Initialize Firebase
